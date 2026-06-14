@@ -1,0 +1,40 @@
+# Local database configuration with credentials
+dbconfig.inc.php
+
+# Environment and secret files
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Dependency folders
+vendor/
+node_modules/
+
+# Logs and runtime files
+*.log
+logs/
+tmp/
+temp/
+
+# Uploaded/generated files
+uploads/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Archive and backup files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.bak
+*.backup
+*.old
